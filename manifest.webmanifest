@@ -1,0 +1,25 @@
+{
+  "name": "Kristiansund Elektro AS",
+  "short_name": "Kristiansund",
+  "description": "Kristiansund Elektro AS tar elektroarbeid i bolig, næring, offentlige bygg og industri i Kristiansund, fra planlegging til ferdig anlegg.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0d4f5c",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

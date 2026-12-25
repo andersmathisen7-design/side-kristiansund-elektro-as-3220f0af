@@ -1,0 +1,15 @@
+# Kristiansund Elektro AS
+
+- Bransje: Elektrisk installasjonsarbeid
+- Sted: Kristiansund N
+- E-post: post@kristiansundelektro.no
+- Telefon: 913 32 113
+
+## Tjenester
+
+- Elektro i bolig: Oppgradering av anlegget hjemme, nye stikkontakter, sikringsskap og strøm til elbillader.
+- Næring og industri: Komplette elektriske installasjoner for næringsbygg, offentlige bygg og industrianlegg, i tillegg til telekom.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
